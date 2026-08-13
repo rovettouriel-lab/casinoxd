@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Royal Spin</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html, body {
+      width: 100%;
+      height: 100%;
+      background-color: #000000;
+    }
+
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 20px 40px;
+    }
+
+    .logo {
+      color: #ffffff;
+      font-size: 24px;
+      font-weight: 700;
+      letter-spacing: 1px;
+    }
+
+    .btn-login {
+      text-decoration: none;
+      display: inline-block;
+      background-color: #ffffff;
+      color: #000000;
+      border: none;
+      padding: 10px 22px;
+      border-radius: 8px;
+      font-size: 15px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background-color 0.2s ease, transform 0.2s ease;
+    }
+
+    .btn-login:hover {
+      background-color: #dddddd;
+      transform: scale(1.03);
+    }
+
+    main {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .contenedor {
+      display: flex;
+      gap: 30px;
+      flex-wrap: wrap;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .cuadrado {
+      width: 200px;
+      height: 200px;
+      background-color: #111111;
+      border: 2px solid #333333;
+      border-radius: 16px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 16px;
+      cursor: pointer;
+      transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+
+    .cuadrado:hover {
+      transform: scale(1.05);
+      border-color: #666666;
+    }
+
+    .icono {
+      font-size: 56px;
+      line-height: 1;
+    }
+
+    .titulo {
+      color: #ffffff;
+      font-size: 18px;
+      font-weight: 600;
+      text-align: center;
+      letter-spacing: 0.5px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">Royal Spin</div>
+    <a href="login.html" class="btn-login">Iniciar Sesión</a>
+  </header>
+  <main>
+    <div class="contenedor">
+      <div class="cuadrado">
+        <div class="icono">🎰</div>
+        <div class="titulo">Casino Slots</div>
+      </div>
+      <div class="cuadrado">
+        <div class="icono">🚀</div>
+        <div class="titulo">Juegos Crash</div>
+      </div>
+      <div class="cuadrado">
+        <div class="icono">⚽</div>
+        <div class="titulo">Deportes</div>
+      </div>
+    </div>
+  </main>
+</body>
+</html><!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Iniciar Sesión - Royal Spin</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html, body {
+      width: 100%;
+      height: 100%;
+      background-color: #000000;
+    }
+
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .caja-login {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 24px;
+      padding: 20px;
+    }
+
+    .titulo {
+      color: #ffffff;
+      font-size: 26px;
+      font-weight: 700;
+      letter-spacing: 2px;
+    }
+
+    .campo {
+      width: 280px;
+      height: 50px;
+      background-color: #333333;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      padding: 0 16px;
+    }
+
+    .campo input {
+      width: 100%;
+      background: transparent;
+      border: none;
+      outline: none;
+      color: #ffffff;
+      font-size: 15px;
+    }
+
+    .campo input::placeholder {
+      color: #bbbbbb;
+    }
+
+    .btn-entrar {
+      width: 280px;
+      height: 46px;
+      background-color: #ffffff;
+      color: #000000;
+      border: none;
+      border-radius: 10px;
+      font-size: 15px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background-color 0.2s ease, transform 0.2s ease;
+    }
+
+    .btn-entrar:hover {
+      background-color: #dddddd;
+      transform: scale(1.02);
+    }
+
+    .volver {
+      color: #999999;
+      font-size: 13px;
+      text-decoration: none;
+      margin-top: 4px;
+    }
+
+    .volver:hover {
+      color: #ffffff;
+    }
+  </style>
+</head>
+<body>
+  <div class="caja-login">
+    <div class="titulo">INICIAR SESIÓN</div>
+
+    <div class="campo">
+      <input type="text" placeholder="Nombre de Usuario">
+    </div>
+
+    <div class="campo">
+      <input type="password" placeholder="Contraseña">
+    </div>
+
+    <button class="btn-entrar">Entrar</button>
+
+    <a href="index.html" class="volver">Volver al inicio</a>
+  </div>
+</body>
+</html>
+
